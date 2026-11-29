@@ -8,6 +8,8 @@
 - **Department:** FY Mechanical Engineering
 - **Project Type:** Website-Based Software Project
 
+ https://abhinavbothe.github.io/Smart-Composting-System/
+ 
 ## 1. Introduction
 
 Smart Composting System is a website-based project designed to promote organic waste management and explain how organic waste can be converted into useful compost.
